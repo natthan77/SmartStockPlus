@@ -1,0 +1,9 @@
+pandas
+matplotlib
+reportlab
+customtkinter
+fpdf
+openpyxl
+streamlit
+plotly
+paho-mqtt
